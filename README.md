@@ -1,6 +1,6 @@
-# 👋 Hi, I'm Vipul Yadav
+#  Hi, I'm Vipul Yadav
 
-### 💻 Software Developer | 🤖 AI/ML Enthusiast | 🎓 MCA Student at CUSAT
+###  Software Developer |  AI/ML Enthusiast |  MCA Student at CUSAT
 
 I am a postgraduate student pursuing **Master of Computer Applications (MCA) at Cochin University of Science and Technology (CUSAT), Kochi**.
 
